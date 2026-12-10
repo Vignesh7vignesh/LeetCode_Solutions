@@ -7,6 +7,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0200-number-of-islands) |
+| [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -23,4 +24,12 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0200-number-of-islands) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
