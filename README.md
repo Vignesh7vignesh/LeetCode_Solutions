@@ -11,6 +11,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [2256-minimum-average-difference](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -27,6 +28,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0200-number-of-islands) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
 |  |
 | ------- |
@@ -68,4 +70,8 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
+## Graph Theory
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
