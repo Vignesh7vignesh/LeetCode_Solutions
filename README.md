@@ -55,6 +55,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [0537-complex-number-multiplication](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0537-complex-number-multiplication) |
+| [1844-replace-all-digits-with-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Greedy
 |  |
 | ------- |
