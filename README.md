@@ -8,6 +8,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | ------- |
 | [0200-number-of-islands](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0200-number-of-islands) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2256-minimum-average-difference](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Depth-First Search
@@ -62,4 +63,8 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
