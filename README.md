@@ -11,6 +11,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2256-minimum-average-difference](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2545-sort-the-students-by-their-kth-score](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2965-find-missing-and-repeated-values](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -31,6 +32,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | ------- |
 | [0200-number-of-islands](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0200-number-of-islands) |
 | [1572-matrix-diagonal-sum](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
+| [2545-sort-the-students-by-their-kth-score](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2965-find-missing-and-repeated-values](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
@@ -71,6 +73,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 ## Sorting
 |  |
 | ------- |
+| [2545-sort-the-students-by-their-kth-score](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
