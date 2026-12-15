@@ -32,11 +32,13 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 ## Simulation
 |  |
 | ------- |
+| [0537-complex-number-multiplication](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0537-complex-number-multiplication) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Math
 |  |
 | ------- |
+| [0537-complex-number-multiplication](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0537-complex-number-multiplication) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Combinatorics
 |  |
@@ -46,4 +48,8 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
+## String
+|  |
+| ------- |
+| [0537-complex-number-multiplication](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0537-complex-number-multiplication) |
 <!---LeetCode Topics End-->
