@@ -46,6 +46,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [0537-complex-number-multiplication](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0537-complex-number-multiplication) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3612-process-string-with-special-operations-i](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3612-process-string-with-special-operations-i) |
 ## Math
 |  |
 | ------- |
@@ -66,6 +67,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | ------- |
 | [0537-complex-number-multiplication](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0537-complex-number-multiplication) |
 | [1844-replace-all-digits-with-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [3612-process-string-with-special-operations-i](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3612-process-string-with-special-operations-i) |
 ## Greedy
 |  |
 | ------- |
