@@ -9,6 +9,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [0200-number-of-islands](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [1572-matrix-diagonal-sum](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
+| [1829-maximum-xor-for-each-query](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1829-maximum-xor-for-each-query) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
@@ -85,6 +86,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [1829-maximum-xor-for-each-query](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1829-maximum-xor-for-each-query) |
 | [2256-minimum-average-difference](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 ## Graph Theory
 |  |
@@ -110,4 +112,8 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1829-maximum-xor-for-each-query](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1829-maximum-xor-for-each-query) |
 <!---LeetCode Topics End-->
