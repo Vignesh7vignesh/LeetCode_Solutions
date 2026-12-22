@@ -44,6 +44,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2965-find-missing-and-repeated-values) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
@@ -72,15 +73,18 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [0537-complex-number-multiplication](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0537-complex-number-multiplication) |
 | [1844-replace-all-digits-with-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3612-process-string-with-special-operations-i](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3612-process-string-with-special-operations-i) |
 ## Greedy
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
@@ -116,4 +120,8 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [1829-maximum-xor-for-each-query](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1829-maximum-xor-for-each-query) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
