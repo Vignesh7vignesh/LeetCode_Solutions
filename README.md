@@ -6,6 +6,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
 | [0200-number-of-islands](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [1572-matrix-diagonal-sum](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
@@ -124,4 +125,12 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
