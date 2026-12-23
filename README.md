@@ -43,6 +43,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 ## Hash Table
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -74,6 +75,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [0537-complex-number-multiplication](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0537-complex-number-multiplication) |
 | [1844-replace-all-digits-with-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2262-total-appeal-of-a-string](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3612-process-string-with-special-operations-i](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3612-process-string-with-special-operations-i) |
 ## Greedy
@@ -133,4 +135,5 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
+| [2262-total-appeal-of-a-string](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
