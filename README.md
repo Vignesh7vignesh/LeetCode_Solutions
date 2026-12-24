@@ -57,6 +57,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
 | [0537-complex-number-multiplication](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0537-complex-number-multiplication) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -136,4 +137,8 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | ------- |
 | [0053-maximum-subarray](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
 | [2262-total-appeal-of-a-string](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2262-total-appeal-of-a-string) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
