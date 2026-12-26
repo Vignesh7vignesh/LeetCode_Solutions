@@ -19,6 +19,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2965-find-missing-and-repeated-values](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Depth-First Search
 |  |
@@ -47,6 +48,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
@@ -54,6 +56,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3612-process-string-with-special-operations-i](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3612-process-string-with-special-operations-i) |
+| [3842-toggle-light-bulbs](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -90,6 +93,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
