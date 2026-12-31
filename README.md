@@ -106,6 +106,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/1791-find-center-of-star-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Binary Search
 |  |
