@@ -150,4 +150,12 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0021-merge-two-sorted-lists) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Vignesh7vignesh/LeetCode_Solutions/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
